@@ -44,7 +44,10 @@ export class RegistroMaestros implements OnInit {
     'Programación',
     'Bases de datos',
     'Redes',
-    'Matemáticas'
+    'Matemáticas',
+    'Ciencia de Datos',
+    'Inteligencia Artificial',
+    'Ingeniería de Software'
   ];
 
   public materias: string[] = [
@@ -57,7 +60,13 @@ export class RegistroMaestros implements OnInit {
     'Estructuras de datos',
     'Administración de redes',
     'Ingeniería de Software',
-    'Administración de S.O.'
+    'Administración de S.O.',
+    'Inteligencia Artificial',
+    'Ciencia de Datos',
+    'Aprendizaje Automático',
+    'Seguridad Informática',
+    'Arquitectura de Computadoras',
+    'Compiladores'
   ];
 
   ngOnInit(): void {
